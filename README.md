@@ -53,4 +53,20 @@ End-to-end business intelligence and HR analytics dashboards built in **Power BI
 - [Back to table](#dashboards-included)
 
 ### 5. Talent Acquisition
-<img width="512" height="286" alt="image_587
+<img width="512" height="286" alt="image_587ac1" src="https://github.com/user-attachments/assets/513896e0-7b3d-49e6-b602-71445a7e7061" />
+
+- **Hiring Funnel & Speed:** From **3,379** applications in 2025 to **142** joins (**63.7d** Time to Hire, **84.2d** Time to Join, **45.04** Time to Fill, **91.5%** Offer-to-Join Ratio, **71.72%** Offer Acceptance, and **67.7%** filled within SLA).
+- **Source & Cost:** **₹42K** average Cost Per Hire; **Naukri.com (22.36%)**, **Campus Placement (18.8%)**, and **Employee Referrals (17.25%)** led hires, while **Relocation (26)** and **Better Offer (20)** were top decline reasons.
+- [Back to table](#dashboards-included)
+
+### 6. Workforce Overview
+<img width="512" height="286" alt="image_58773d" src="https://github.com/user-attachments/assets/15cd5f30-e10b-4806-9c96-21dd49ef5475" />
+
+- **Headcount & Diversity:** **2,299** total employees (**1,312** active, **987** exited) across **13** departments and **6** locations, with a **35.3%** female workforce (**811** female, **1,488** male).
+- **Distribution:** **Engineering (824)** is the largest department and **Bengaluru (708)** is the top hub, followed by **Hyderabad (426)** and **Pune (420)**; hiring recovered to **252** in 2025 after dipping to **164** in 2023.
+- [Back to table](#dashboards-included)
+
+## How to Open the Reports
+
+1. Click any `.pbix` file in the table above (or in the repository file list) and select **Download** / **View raw**.
+2. Open the file in **Power BI Desktop** to explore all interactive slicers, tooltips, and drill-through views.
